@@ -1,0 +1,49 @@
+.card {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  z-index: 20;
+  display: none;
+  width: min(92vw, 540px);
+  transform: translateX(-50%);
+  border-color: #ede9fe;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 20px 60px rgba(168, 85, 247, 0.12);
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.title {
+  color: #1e293b;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.text {
+  margin-top: 0.25rem;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.iconWrap {
+  padding: 0.75rem;
+  border-radius: 9999px;
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .card {
+    display: block;
+  }
+}

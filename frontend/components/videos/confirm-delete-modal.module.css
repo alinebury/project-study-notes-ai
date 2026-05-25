@@ -1,0 +1,103 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(15, 23, 42, 0.52);
+  backdrop-filter: blur(10px);
+}
+
+.dialog {
+  width: min(100%, 28rem);
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border: 1px solid rgba(248, 113, 113, 0.16);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.18);
+}
+
+.iconWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 9999px;
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.content {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.title {
+  color: #0f172a;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.description {
+  color: #64748b;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.75rem;
+}
+
+.confirmButton {
+  border-color: rgba(239, 68, 68, 0.18);
+  background: #ef4444;
+  color: #ffffff;
+  box-shadow: 0 12px 28px rgba(239, 68, 68, 0.2);
+}
+
+.confirmButton:hover {
+  background: #dc2626;
+}
+
+.actionIcon,
+.spinner {
+  width: 1rem;
+  height: 1rem;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (min-width: 640px) {
+  .dialog {
+    padding: 1.75rem;
+  }
+
+  .actions {
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+}

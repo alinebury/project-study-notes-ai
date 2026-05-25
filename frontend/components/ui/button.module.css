@@ -1,0 +1,72 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  border: none;
+  border-radius: 18px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.button:disabled {
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(196, 132, 252, 0.45);
+}
+
+.variantDefault {
+  background: linear-gradient(90deg, #7c3aed, #e9d5ff);
+  color: #ffffff;
+  box-shadow: 0 10px 40px rgba(168, 85, 247, 0.25);
+}
+
+.variantDefault:hover {
+  transform: scale(1.02);
+}
+
+.variantSecondary {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.6);
+  color: #475569;
+  box-shadow: 0 10px 30px rgba(168, 85, 247, 0.08);
+}
+
+.variantSecondary:hover {
+  background: #ffffff;
+}
+
+.variantGhost {
+  background: transparent;
+  color: #475569;
+}
+
+.variantGhost:hover {
+  background: #f5f3ff;
+  color: #6d28d9;
+}
+
+.sizeDefault {
+  height: 44px;
+  padding: 0 20px;
+}
+
+.sizeLg {
+  height: 48px;
+  padding: 0 24px;
+}
+
+.sizeIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  padding: 0;
+}

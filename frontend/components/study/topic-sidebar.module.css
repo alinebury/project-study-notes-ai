@@ -1,0 +1,74 @@
+.wrapper {
+  display: grid;
+  gap: 1rem;
+}
+
+.content {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.title {
+  color: #1e293b;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.topicItem {
+  padding: 0.75rem 1rem;
+  border-left: 4px solid transparent;
+  border-radius: 1rem;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 0.875rem;
+  transition: all 0.25s ease;
+}
+
+.topicItemActive {
+  border-left-color: #8b5cf6;
+  background: #f5f3ff;
+  color: #6d28d9;
+}
+
+.topicIndex {
+  margin-right: 0.5rem;
+  color: #94a3b8;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.tipCard {
+  border: 1px dashed #ddd6fe;
+  background: rgba(245, 243, 255, 0.7);
+}
+
+.tipContent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.tipIconWrap {
+  padding: 0.5rem;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #7c3aed;
+}
+
+.tipIcon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.tipTitle {
+  color: #1e293b;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.tipText {
+  margin-top: 0.25rem;
+  color: #64748b;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}

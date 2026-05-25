@@ -1,0 +1,160 @@
+.wrapper {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, #f8f5ff, #f4fbff);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at top left, rgba(244, 114, 182, 0.2), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(125, 211, 252, 0.2), transparent 30%);
+}
+
+.blurOne {
+  position: absolute;
+  top: 4rem;
+  left: 2rem;
+  width: 10rem;
+  height: 10rem;
+  border-radius: 9999px;
+  background: rgba(244, 114, 182, 0.2);
+  filter: blur(48px);
+}
+
+.blurTwo {
+  position: absolute;
+  right: 2rem;
+  bottom: 4rem;
+  width: 13rem;
+  height: 13rem;
+  border-radius: 9999px;
+  background: rgba(125, 211, 252, 0.25);
+  filter: blur(48px);
+}
+
+.container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 6rem);
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.card {
+  width: 100%;
+  max-width: 520px;
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 20px 60px rgba(168, 85, 247, 0.12);
+}
+
+.content {
+  padding: 2rem;
+}
+
+.header {
+  text-align: center;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #ede9fe;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 0.25rem 0.75rem;
+  color: #7c3aed;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.brandIcon {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+.title {
+  margin-top: 0.75rem;
+  background: linear-gradient(90deg, #f472b6, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 0.75rem;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.features {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.featureCard {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 1rem;
+  box-shadow: 0 10px 30px rgba(168, 85, 247, 0.08);
+}
+
+.featureTitle {
+  color: #1e293b;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.featureDescription {
+  margin-top: 0.25rem;
+  color: #64748b;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.footerText {
+  text-align: center;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.footerLink {
+  color: #7c3aed;
+  font-weight: 600;
+}
+
+.footerLink:hover {
+  color: #8b5cf6;
+}
+
+.footer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+  color: #64748b;
+  font-size: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .content {
+    padding: 2.5rem;
+  }
+}

@@ -1,0 +1,146 @@
+.card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(168, 85, 247, 0.12);
+}
+
+.card:focus-within {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(168, 85, 247, 0.12);
+}
+
+.linkOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: 24px;
+}
+
+.linkOverlay:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 2px rgba(196, 132, 252, 0.55);
+}
+
+.deleteButton {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 3;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.24s ease, transform 0.24s ease, background-color 0.24s ease;
+}
+
+.card:hover .deleteButton,
+.card:focus-within .deleteButton {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.thumbnail {
+  height: 11rem;
+  background-position: center;
+  background-size: cover;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  gap: 1rem;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.date {
+  color: #94a3b8;
+  font-size: 0.75rem;
+}
+
+.title {
+  color: #1e293b;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.description {
+  display: -webkit-box;
+  margin-top: 0.5rem;
+  color: #64748b;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.progressSection {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.progressHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #64748b;
+  font-size: 0.75rem;
+}
+
+.progressTrack {
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: #f1f5f9;
+}
+
+.progressFill {
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #7dd3fc, #a855f7);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.footerStatus,
+.footerLink {
+  display: inline-flex;
+  align-items: center;
+}
+
+.footerStatus {
+  gap: 0.5rem;
+}
+
+.footerLink {
+  gap: 0.25rem;
+  color: #7c3aed;
+  font-weight: 500;
+}
+
+.icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .deleteButton {
+    opacity: 1;
+    transform: none;
+  }
+}
